@@ -1,4 +1,4 @@
 # Overview
-## Protocols
+### Protocols
 * Message Structure
 * Database Structure
