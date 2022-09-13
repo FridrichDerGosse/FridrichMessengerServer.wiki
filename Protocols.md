@@ -11,6 +11,24 @@ Log into an existing user account. <br>
 * `String` username
 * `String` password
 
+***
+### - register
+Create a new account. Note: usernames have to be unique. <br>
+**Requires**:
+* `String` username
+* `String` password
+
+***
+### - get_users
+Get a list off all registered users. Optional with filter. <br>
+**Optional**:
+* `String` keyword - results have to contain *keyword*
+
+***
+### - get_chats
+Log into an existing user account. <br>
+
+
 
 
 <br><br><br>
