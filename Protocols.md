@@ -16,6 +16,7 @@ Log into an existing user account. <br>
 * (fail) `String` cause
 * (fail) `String` details
 
+
 ***
 ### `register`
 Create a new account. Note: usernames have to be unique. <br>
@@ -27,6 +28,7 @@ Create a new account. Note: usernames have to be unique. <br>
 * `Boolean` success
 * (fail) `String` cause
 * (fail) `String` details
+
 
 ***
 ### `get_users`
@@ -40,6 +42,22 @@ Get a list off all registered users. Optional with filter. <br>
 * (fail) `String` cause
 * (fail) `String` details
 
+
+***
+### `create_chat`
+Log into an existing user account. <br>
+
+**Requires**:
+* `String` name - How the chat should be named
+* `List[String]` users - The users that should participate in that chat
+
+**Returns**
+* `Boolean` success
+* (success) `list[dict]` data
+* (fail) `String` cause
+* (fail) `String` details
+
+
 ***
 ### `get_chats`
 Log into an existing user account. <br>
@@ -49,6 +67,7 @@ Log into an existing user account. <br>
 * (success) `list[dict]` data
 * (fail) `String` cause
 * (fail) `String` details
+
 
 ***
 ### `send_message`
@@ -63,6 +82,8 @@ Log into an existing user account. <br>
 * (fail) `String` cause
 * (fail) `String` details
 
+
+***
 ### `get_messages`
 Log into an existing user account. <br>
 
@@ -77,11 +98,19 @@ Log into an existing user account. <br>
 
 
 <br><br><br>
-## example message
+## Example message
+### Request
 ```json
 {
     "type": "send_message",
     "chat_id": 1,
     "content": "Hello World!",
+}
+```
+### Answer
+```json
+{
+    "success": "true",
+    "content": [{}],
 }
 ```
