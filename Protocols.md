@@ -110,6 +110,6 @@ Log into an existing user account. <br>
 ### Answer
 ```json
 {
-    "success": "true",
+    "success": true,
 }
 ```
