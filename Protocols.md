@@ -111,6 +111,5 @@ Log into an existing user account. <br>
 ```json
 {
     "success": "true",
-    "content": [{}],
 }
 ```
