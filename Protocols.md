@@ -104,12 +104,12 @@ Log into an existing user account. <br>
 {
     "type": "send_message",
     "chat_id": 1,
-    "content": "Hello World!",
+    "content": "Hello World!"
 }
 ```
 ### Answer
 ```json
 {
-    "success": true,
+    "success": true
 }
 ```
