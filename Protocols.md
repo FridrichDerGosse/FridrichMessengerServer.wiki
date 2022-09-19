@@ -31,29 +31,15 @@ Create a new account. Note: usernames have to be unique. <br>
 
 
 ***
-### `get_users`
-Get a list off all registered users. Optional with filter. <br>
-**Optional**:
-* `String` keyword - results have to contain *keyword*
-
-**Returns**
-* `Boolean` success
-* (success) `list[dict]` data
-* (fail) `String` cause
-* (fail) `String` details
-
-
-***
 ### `create_chat`
 Log into an existing user account. <br>
 
 **Requires**:
 * `String` name - How the chat should be named
-* `List[String]` users - The users that should participate in that chat
+* `List[Int]` user_ids - The ids of the users that should participate in that chat
 
 **Returns**
 * `Boolean` success
-* (success) `list[dict]` data
 * (fail) `String` cause
 * (fail) `String` details
 
@@ -96,6 +82,20 @@ Log into an existing user account. <br>
 * (fail) `String` cause
 * (fail) `String` details
 
+
+***
+### `user_lookup`
+Get a users username and id from either of them. <br>
+
+**Optional** (**ON OF THEM HAS TO BE GIVEN**):
+* `Integer` id - The ID of the user you are searching for
+* `String` username - The username of the user you are searching for
+
+**Returns**
+* `Boolean` success
+* (success) `dict` data
+* (fail) `String` cause
+* (fail) `String` details
 
 <br><br><br>
 ## Example message
