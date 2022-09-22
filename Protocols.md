@@ -97,6 +97,20 @@ Get a users username and id from either of them. <br>
 * (fail) `String` cause
 * (fail) `String` details
 
+
+***
+### `leave_chat`
+Get a users username and id from either of them. <br>
+
+**Optional** (**ON OF THEM HAS TO BE GIVEN**):
+* `Integer` chat_id - The ID of chat you are trying to leave
+
+**Returns**
+* `Boolean` success
+* (fail) `String` cause
+* (fail) `String` details
+
+
 <br><br><br>
 ## Example message
 ### Request
